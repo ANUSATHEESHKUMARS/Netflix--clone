@@ -8,7 +8,8 @@ const API_OPTIONS = {
   method: 'GET',
   headers: {
     accept: 'application/json',
-    Authorization: 'Bearer eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJhNmU4NmY4YWU3Yjc5YjM5YWU3YTFiMzk3MTM3NGU0OCIsIm5iZiI6MTc2MTcyODAwNC43NTEwMDAyLCJzdWIiOiI2OTAxZDYwNGMxMjk3ODgyYTZmODkxZDIiLCJzY29wZXMiOlsiYXBpX3JlYWQiXSwidmVyc2lvbiI6MX0.LftYtipdGiu-C4apowAQJXGJ2iHnWNyWARZiE'
+    Authorization:
+      'Bearer eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJhNmU4NmY4YWU3Yjc5YjM5YWU3YTFiMzk3MTM3NGU0OCIsIm5iZiI6MTc2MTcyODAwNC43NTEwMDAyLCJzdWIiOiI2OTAxZDYwNGMxMjk3ODgyYTZmODkxZDIiLCJzY29wZXMiOlsiYXBpX3JlYWQiXSwidmVyc2lvbiI6MX0.LftYtipdGiu-C4apowAQJXGgZZaXGJ2iHnWNyWARZiE'
   }
 };
 
@@ -126,6 +127,7 @@ const Player = () => {
           ) : (
             <div className='player-video__fallback'>
               <p>Trailer not available</p>
+             
             </div>
           )}
         </div>
